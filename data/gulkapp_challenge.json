@@ -1,0 +1,24 @@
+{
+    "id": 153031925,
+    "name": "gulkapp challenge",
+    "author": "@jeamzGD",
+    "creators": [],
+    "verifier": "@jeamzGD",
+    "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
+    "percentToQualify": 100,
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "@L1myo",
+            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "@greengiraffe",
+            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

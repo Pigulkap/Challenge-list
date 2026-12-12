@@ -1,0 +1,18 @@
+{
+    "id": 153444652,
+    "name": "red elephant 931",
+    "author": "@terrablade12",
+    "creators": [],
+    "verifier": "@terrablade12",
+    "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
+    "percentToQualify": 100,
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "@greengiraffe",
+            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

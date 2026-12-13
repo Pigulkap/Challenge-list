@@ -7,5 +7,12 @@
     "verification": "https://www.youtube.com/watch?v=AOmHLNl3aHA",
     "percentToQualify": 100,
     "password": "Free To Copy",
-    "records": []
+    "records": [
+         {
+            "user": "Devesto",
+            "link": "",
+            "percent": 100,
+            "hz": 59
+        }
+    ]
 }

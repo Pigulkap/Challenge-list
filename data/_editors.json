@@ -1,27 +1,22 @@
 [
     {
-        "role": "owner",
-        "name": "List Owner",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "role": "owner", "Gulkap"
+        "name": "List Owner", "Gulkap"
+        "link": "https://www.youtube.com/@gulkapp"
     },
     {
-        "role": "admin",
-        "name": "List Admin",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "role": "admin", "Gulkap"
+        "name": "List Admin", "Gulkap"
+        "link": "https://www.youtube.com/@gulkapp"
     },
     {
-        "role": "helper",
-        "name": "List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "role": "helper", "Melvin"
+        "name": "List Helper", "Melvin"
+        "link": "https://www.youtube.com/@gulkapp"
     },
     {
-        "role": "trial",
-        "name": "Trial List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
-    },
-    {
-        "role": "dev",
-        "name": "List Coder",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "role": "dev", "Gulkap"
+        "name": "List Coder", "Gulkap"
+        "link": "https://www.youtube.com/@gulkapp"
     }
 ]

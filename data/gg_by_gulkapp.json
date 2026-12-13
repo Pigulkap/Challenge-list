@@ -1,22 +1,22 @@
 {
     "id": 153298280,
-    "name": "gg by gulkapp",
-    "author": "@gulkapp",
+    "name": "gg",
+    "author": "@gulkap",
     "creators": [],
-    "verifier": "@gulkapp",
-    "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
+    "verifier": "@gulkap",
+    "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [
         {
             "user": "@chicken butt",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "link": "",
             "percent": 100,
             "hz": 240
         },
         {
             "user": "@L1myo",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "link": "",
             "percent": 100,
             "hz": 240
         }

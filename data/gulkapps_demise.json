@@ -1,0 +1,18 @@
+{
+    "id": 153810612,
+    "name": "gulkapps demise",
+    "author": "@expired",
+    "creators": [],
+    "verifier": "@expired",
+    "verification": "https://youtu.be/6WiT8irJy_U",
+    "percentToQualify": 100,
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "@gulkap",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

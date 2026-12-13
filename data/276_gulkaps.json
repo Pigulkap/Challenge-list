@@ -1,9 +1,9 @@
 {
     "id": 153331179,
     "name": "276 gulkaps",
-    "author": "@greengiraffe",
-    "creators": [],
-    "verifier": "@greengiraffe",
+    "author": "greengiraffe",
+    "creators": ["greengiraffe"],
+    "verifier": "greengiraffe",
     "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",

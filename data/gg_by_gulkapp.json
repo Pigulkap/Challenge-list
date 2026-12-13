@@ -1,21 +1,21 @@
 {
     "id": 153298280,
     "name": "gg",
-    "author": "@gulkap",
-    "creators": [],
-    "verifier": "@gulkap",
+    "author": "gulkap",
+    "creators": ["gulkap"],
+    "verifier": "gulkap",
     "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [
         {
-            "user": "@chicken butt",
+            "user": "chicken butt",
             "link": "",
             "percent": 100,
             "hz": 240
         },
         {
-            "user": "@L1myo",
+            "user": "L1myo",
             "link": "",
             "percent": 100,
             "hz": 240

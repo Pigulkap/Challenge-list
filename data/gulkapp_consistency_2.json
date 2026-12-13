@@ -1,27 +1,27 @@
 {
     "id": 153315169,
     "name": "gulkap consistency 2",
-    "author": "@L1myo",
-    "creators": [],
-    "verifier": "@L1myo",
+    "author": "L1myo",
+    "creators": ["L1myo"],
+    "verifier": "L1myo",
     "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [
         {
-            "user": "@jolly femboy",
+            "user": "Waffleman",
             "link": "",
             "percent": 100,
             "hz": 240
         },
         {
-            "user": "@jeamzGD",
+            "user": "jeamzGD",
             "link": "",
             "percent": 100,
             "hz": 240
         },
         {
-            "user": "@!cinderblock!",
+            "user": "!cinderblock!",
             "link": "",
             "percent": 100,
             "hz": 240

@@ -1,9 +1,9 @@
 {
     "id": 153722187,
     "name": "Rabbit Hole",
-    "author": "@8venturesishere",
-    "creators": [],
-    "verifier": "@8venturesishere",
+    "author": "8venturesishere",
+    "creators": ["8venturesishere"],
+    "verifier": "8venturesishere",
     "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",

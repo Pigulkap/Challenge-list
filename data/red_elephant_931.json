@@ -1,15 +1,15 @@
 {
     "id": 153444652,
     "name": "red elephant 931",
-    "author": "@terrablade12",
-    "creators": [],
-    "verifier": "@terrablade12",
+    "author": "terrablade12",
+    "creators": ["terrablade12"],
+    "verifier": "terrablade12",
     "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [
         {
-            "user": "@greengiraffe",
+            "user": "greengiraffe",
             "link": "",
             "percent": 100,
             "hz": 240

@@ -1,21 +1,21 @@
 {
     "id": 153543187,
     "name": "gulkwhatsapp",
-    "author": "@jolly femboy",
-    "creators": [],
-    "verifier": "@jolly femboy",
+    "author": "Waffleman",
+    "creators": ["Waffleman"],
+    "verifier": "Waffleman",
     "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [
         {
-            "user": "@gulkap",
+            "user": "gulkap",
             "link": "",
             "percent": 100,
             "hz": 240
         },
         {
-            "user": "@ronomael",
+            "user": "ronomael",
             "link": "",
             "percent": 100,
             "hz": 240

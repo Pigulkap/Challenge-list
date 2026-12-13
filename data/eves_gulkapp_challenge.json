@@ -1,9 +1,9 @@
 {
     "id": 153327831,
     "name": "eves gulkapp challenge",
-    "author": "@8venturesishere",
-    "creators": [],
-    "verifier": "@8venturesishere",
+    "author": "8venturesishere",
+    "creators": ["8venturesishere"],
+    "verifier": "8venturesishere",
     "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",

@@ -1,21 +1,21 @@
 {
     "id": 153031925,
     "name": "gulkapp challenge",
-    "author": "@jeamzGD",
-    "creators": [],
-    "verifier": "@jeamzGD",
+    "author": "jeamzGD",
+    "creators": ["jeamzGD"],
+    "verifier": "jeamzGD",
     "verification": "",
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [
         {
-            "user": "@L1myo",
+            "user": "L1myo",
             "link": "",
             "percent": 100,
             "hz": 240
         },
         {
-            "user": "@greengiraffe",
+            "user": "greengiraffe",
             "link": "",
             "percent": 100,
             "hz": 240

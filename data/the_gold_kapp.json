@@ -1,0 +1,18 @@
+{
+    "id": 150035395,
+    "name": "The Gold Kapp",
+    "author": "sonicwavegmd",
+    "creators": ["sonicwavegmd"],
+    "verifier": "sonicwavegmd",
+    "verification": "https://m.youtube.com/shorts/RrOQHPPVzI0?ra=m",
+    "percentToQualify": 100,
+    "password": "Free To Copy",
+    "records": [
+         {
+            "user": "8venturesishere",
+            "link": "",
+            "percent": 100,
+            "hz": 59
+         }
+    ]
+}

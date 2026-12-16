@@ -1,0 +1,24 @@
+{
+    "id": 145326262,
+    "name": "Adam challenge 2",
+    "author": "pipotam bear",
+    "creators": ["pipotam bear"],
+    "verifier": "pipotam bear",
+    "verification": "https://youtu.be/f0Ewq0QwyNc",
+    "percentToQualify": 100,
+    "password": "Free To Copy",
+    "records": [
+         {
+            "user": "expired",
+            "link": "https://medal.tv/games/geometry-dash/clips/o8BSuE8hvunJmROYK?invite=cr-MSxhd0ssMTkwODE4MTEw",
+            "percent": 100,
+            "hz": 59
+         },
+            {
+            "user": "chicken butt",
+            "link": "",
+            "percent": 100,
+            "hz": 59
+         }
+    ]
+}

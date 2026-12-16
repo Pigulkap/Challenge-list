@@ -7,5 +7,12 @@
     "verification": "https://www.youtube.com/watch?v=Edjls7J3hSg",
     "percentToQualify": 100,
     "password": "Free To Copy",
-    "records": []
+    "records": [
+           {
+            "user": "Adamalesk0",
+            "link": "https://youtu.be/LDpN4gHvi3E",
+            "percent": 100,
+            "hz": 59
+         }
+    ]
 }

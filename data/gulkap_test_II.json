@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [
-    ]
+            {
+            "user": "Adamelesk0",
+            "link": "https://youtu.be/LrGq6-Cb9s4",
+            "percent": 100,
+            "hz": 59
+         }
+            ]
 }

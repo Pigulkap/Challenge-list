@@ -6,6 +6,25 @@
     "verifier": "A table",
     "verification": "https://youtu.be/mB0HqpYoIVs",
     "percentToQualify": 100,
-    "password": "Free To Copyw",
-    "records": [ ]
+    "password": "Free To Copy",
+    "records": [ 
+           {
+            "user": "Devesto",
+            "link": "",
+            "percent": 100,
+            "hz": 59
+         },
+            {
+            "user": "SGDfool",
+            "link": "https://medal.tv/games/geometry-dash/clips/o8WI8audYNTULq-bx?invite=cr-MSxzOUUsMTA5NTkwMjQ2NQ",
+            "percent": 100,
+            "hz": 59
+         },
+          {
+            "user": "chicken butt",
+            "link": "",
+            "percent": 100,
+            "hz": 59
+         }
+    ]
 }

@@ -7,5 +7,12 @@
     "verification": "https://youtu.be/ixPGYwrSiGA",
     "percentToQualify": 100,
     "password": "Free To Copy",
-    "records": [ ]
+    "records": [ 
+           {
+            "user": "chicken butt",
+            "link": "https://youtu.be/LG1syxhb0Qs",
+            "percent": 100,
+            "hz": 59
+         }
+    ]
 }

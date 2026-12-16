@@ -8,5 +8,23 @@
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [ 
+       {
+            "user": "FanOfGrass",
+            "link": "https://youtu.be/xeoVaBLB-K8?is=P8ZjDRorXWrX8gCO ",
+            "percent": 100,
+            "hz": 59
+         },
+          {
+            "user": "Adamalesk0",
+            "link": "https://youtu.be/xMMP0xI-8rQ",
+            "percent": 100,
+            "hz": 59
+         },
+         {
+            "user": "Mr.Pika",
+            "link": "https://youtu.be/xMMP0xI-8rQ",
+            "percent": 100,
+            "hz": 59
+         }
       ]
 }

@@ -1,0 +1,18 @@
+{
+   "id": 150760657,
+    "name": "swing challenge",
+    "author": "CooperGD",
+    "creators": ["CooperGD"],
+    "verifier": "CooperGD",
+    "verification": "https://youtu.be/yli0gB5aEfQ",
+    "percentToQualify": 100,
+    "password": "Free To Copy",
+    "records": [ 
+           {
+            "user": "chicken butt",
+            "link": "https://youtu.be/LG1syxhb0Qs",
+            "percent": 100,
+            "hz": 59
+         }
+    ]
+}

@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [ 
+         {
+            "user": "Mr.Pika",
+            "link": "https://youtu.be/oVBRsSdo4TM",
+            "percent": 100,
+            "hz": 59
+         }
     ]
 }

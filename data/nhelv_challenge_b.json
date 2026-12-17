@@ -7,5 +7,12 @@
     "verification": "https://youtu.be/qcC3KlVE2Po",
     "percentToQualify": 100,
     "password": "Free To Copy",
-    "records": [ ]
+    "records": [ 
+        {
+            "user": "Mr.Pika",
+            "link": "https://youtu.be/Zh1YR3xxnDA",
+            "percent": 100,
+            "hz": 59
+         }
+    ]
 }

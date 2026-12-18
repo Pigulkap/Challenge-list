@@ -1,5 +1,5 @@
 {
-   "id": 154076180,
+   "id": 154077242,
     "name": "artemis II",
     "author": "pipotam bear",
     "creators": ["pipotam bear"],
@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [ 
+         {
+            "user": "Adamalesk0",
+            "link": "https://youtu.be/ckvhUVICZ4Q",
+            "percent": 100,
+            "hz": 59
+         }
     ]
 }

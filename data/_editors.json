@@ -1,22 +1,22 @@
 [
     {
-        "role": "owner", "Gulkap"
-        "name": "List Owner", "Gulkap"
+        "role": "owner",
+        "name": "Gulkap",
         "link": "https://www.youtube.com/@gulkapp"
     },
     {
-        "role": "admin", "Gulkap"
-        "name": "List Admin", "Gulkap"
+        "role": "admin",
+        "name": "Gulkap",
         "link": "https://www.youtube.com/@gulkapp"
     },
     {
-        "role": "helper", "Melvin"
-        "name": "List Helper", "Melvin"
-        "link": "https://www.youtube.com/@gulkapp"
+        "role": "helper",
+        "name": "Gulkap",
+        "link": ""
     },
     {
-        "role": "dev", "Gulkap"
-        "name": "List Coder", "Gulkap"
-        "link": "https://www.youtube.com/@gulkapp"
+        "role": "dev",
+        "name": "Gulkap",
+        "link": ""
     }
 ]

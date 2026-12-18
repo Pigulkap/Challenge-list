@@ -7,5 +7,12 @@
     "verification": "https://youtu.be/Umm8dvv42js?si=Yv32A9JUyyxYZi4t",
     "percentToQualify": 100,
     "password": "Free To Copy",
-    "records": []
+    "records": [
+         {
+            "user": "OK1324",
+            "link": "https://youtu.be/mNrWMmxsHcg",
+            "percent": 100,
+            "hz": 59
+         }
+    ]
 }

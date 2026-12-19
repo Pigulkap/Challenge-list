@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free To Copy",
     "records": [ 
+         {
+            "user": "mzxlt",
+            "link": "https://youtu.be/Esg0hjt_ldg",
+            "percent": 100,
+            "hz": 59
+         }
     ]
 }

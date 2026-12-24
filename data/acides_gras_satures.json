@@ -1,0 +1,19 @@
+{
+   "id": 154487420,
+    "name": "acides gras satures",
+    "author": "gulkap",
+    "creators": ["gulkap"],
+    "verifier": "gulkap",
+    "verification": "https://youtu.be/tYZB2qLaQt0",
+    "percentToQualify": 100,
+    "password": "Free To Copy",
+    "records": [ 
+        {
+            "user": "expired",
+            "link": "",
+            "percent": 100,
+            "hz": 59
+         }
+
+    ]
+}

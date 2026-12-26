@@ -69,7 +69,7 @@
             "hz": 59
          },
             {
-            "user": "Jaschi",
+            "user": "jaschi0310",
             "link": "https://youtu.be/OK6uwrEcuIE",
             "percent": 100,
             "hz": 59
@@ -85,7 +85,14 @@
             "link": "https://www.youtube.com/watch?v=5_vzX58FPNc",
             "percent": 100,
             "hz": 59
+         },
+            {
+            "user": "sp4rkzgaming",
+            "link": "https://youtu.be/L_PoOubKbEM?is=795efohTDBdB2-zH",
+            "percent": 100,
+            "hz": 59
          }
+
       
     ]
 }
